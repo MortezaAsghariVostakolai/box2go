@@ -1,0 +1,18 @@
+# Build artifacts
+*.o
+*.a
+*.exe
+*.out
+*.so
+*.dylib
+
+# SWIG build
+swig/build/
+
+# Go
+*.test
+*.prof
+
+# OS
+.DS_Store
+Thumbs.db
